@@ -1,0 +1,13 @@
+loyalty_tier,segment,customers,total_revenue,avg_order_value
+Gold,Consumer,83,6573709.14,12690.56
+Bronze,Consumer,76,5855834.13,12730.07
+Platinum,Consumer,81,5701017.46,13166.32
+Bronze,Corporate,63,5492300.69,13461.52
+Gold,SME,64,5347218.79,12884.86
+Platinum,SME,64,5073485.9,12975.67
+Silver,Consumer,63,4617228.3,12615.38
+Silver,SME,58,4612240.93,13934.26
+Silver,Corporate,62,4545756.22,12592.12
+Platinum,Corporate,57,4515939.02,12406.43
+Gold,Corporate,64,4499726.27,11687.6
+Bronze,SME,60,4379709.92,11933.81

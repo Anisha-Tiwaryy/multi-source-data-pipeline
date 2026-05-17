@@ -1,0 +1,21 @@
+customer_id,full_name,segment,loyalty_tier,total_orders,lifetime_value
+CUST0308,Riya Singh,Consumer,Bronze,14,246081.71
+CUST0307,Riya Reddy,Consumer,Bronze,13,227988.22
+CUST0328,Arjun Das,Corporate,Silver,14,223775.74
+CUST0320,Ananya Joshi,Consumer,Bronze,12,219275.21
+CUST0704,Priya Kumar,SME,Silver,9,216097.83
+CUST0638,Rohit Gupta,Consumer,Platinum,9,211147.55
+CUST0047,Aarav Kumar,SME,Platinum,11,208711.14
+CUST0158,Karan Mehta,Consumer,Silver,12,206176.64
+CUST0655,Karan Singh,Corporate,Gold,11,205096.21
+CUST0703,Riya Mehta,Corporate,Bronze,13,204158.61
+CUST0595,Priya Patel,SME,Silver,9,195968.0
+CUST0212,Riya Patel,SME,Gold,10,193622.31
+CUST0370,Amit Singh,Corporate,Bronze,9,188283.44
+CUST0176,Arjun Joshi,Corporate,Platinum,10,187451.22
+CUST0515,Rohit Patel,SME,Gold,11,185619.26
+CUST0511,Arjun Sharma,Corporate,Silver,8,184463.48
+CUST0620,Sneha Reddy,SME,Gold,11,179777.27
+CUST0608,Riya Joshi,SME,Bronze,10,177291.95
+CUST0008,Karan Patel,Corporate,Platinum,8,176731.36
+CUST0186,Aarav Reddy,Corporate,Bronze,10,170334.29

@@ -1,0 +1,25 @@
+# Environment
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (raw source files - too large for GitHub)
+data/raw/customers.db
+data/raw/sales_transactions.csv
+data/raw/product_catalog.json
+
+# Keep processed outputs
+!data/processed/.gitkeep
+!data/raw/.gitkeep
+
+# Reports (auto-generated)
+reports/
+
+# Logs
+pipeline_run.log
+
+# OS
+.DS_Store
+Thumbs.db
